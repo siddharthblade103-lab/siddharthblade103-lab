@@ -1,16 +1,17 @@
-## Hi there 👋
+# Siddharth Maurya
 
-<!--
-**siddharthblade103-lab/siddharthblade103-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Founder & CEO, Blade Industries** · Lucknow, India
 
-Here are some ideas to get you started:
+Building the **Blade ecosystem** — launching **March 2027**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm building
+
+- **Blade Industries** — the official website and home of the Blade ecosystem: [bladeind.dev](https://bladeind.dev)
+- **Try Again** — a gamified student focus timer for Android with streaks and gem rewards
+- Early-stage experiments in browser games and web experiences
+
+## Connect
+
+- Website: [bladeind.dev](https://bladeind.dev)
+- Personal site: [ogsiddharth.me](https://ogsiddharth.me)
+- LinkedIn: [ogsiddharth](https://www.linkedin.com/in/ogsiddharth)
