@@ -50,3 +50,11 @@ I contribute at a natural pace, with focused, quality changes and clear pull-req
 - Follow each project's license and keep original credits intact.
 - Prefer small, well-tested, well-documented contributions over rushed changes.
 - Make every project better through accessibility, clarity, and reliability.
+
+## Agent skills
+
+Custom [Agent Skills](https://github.com/anthropics/skills) installed in this repository under [`.github/skills/`](https://github.com/siddharthblade103-lab/siddharthblade103-lab/tree/main/.github/skills) for Copilot/Claude agents:
+
+- **open-source-contribution** — quality upstream PR workflow
+- **bug-fix-and-test** — reproduce-first bug fixing with regression tests
+- **frontend-design** — accessible, polished web UI
