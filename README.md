@@ -13,7 +13,7 @@ I build original, practical software across AI, gamified learning, and the web. 
 ## Tech stack
 
 - **Languages:** TypeScript, JavaScript, Python, Kotlin, HTML/CSS
-- **Frontend:** React, Vite, modern CSS
+- **Frontend:** React, Vite, Tailwind CSS, modern CSS
 - **AI & tooling:** LLM APIs, AI agents, GitHub Copilot, Model Context Protocol (MCP)
 - **Practices:** small focused PRs, regression tests, clear documentation, accessibility
 
@@ -34,6 +34,7 @@ I contribute at a natural pace, with focused, quality changes and clear pull-req
 - **[anthropics/claude-agent-sdk-python](https://github.com/anthropics/claude-agent-sdk-python)** — [PR #1706](https://github.com/anthropics/claude-agent-sdk-python/pull/1706): prevent key collisions in the Redis/S3 session-store examples, with regression tests. *(Under review)*
 - **[excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)** — [PR #13149](https://github.com/excalidraw/excalidraw/pull/13149): dedupe rectangle corner intersections in the math package, with a regression test. *(Under review)*
 - **[vitejs/vite](https://github.com/vitejs/vite)** — [PR #24571](https://github.com/vitejs/vite/pull/24571): prevent `loadEnv` mode from escaping `envDir`, with a regression test. *(Under review)*
+- **[tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss)** — [PR #20858](https://github.com/tailwindlabs/tailwindcss/pull/20858): fix segment stack depth overflow for deeply nested delimiters, with a regression test. *(Under review)*
 - **[vanilla-js-projects-hub](https://github.com/Sarfarosh-0/vanilla-js-projects-hub)** (MIT License)
   - [PR #32](https://github.com/Sarfarosh-0/vanilla-js-projects-hub/pull/32) — Merged: clear the Basic Timer and To-Do List console errors.
   - [PR #33](https://github.com/Sarfarosh-0/vanilla-js-projects-hub/pull/33) — Digital Clock: persist and restore 12/24-hour format.
