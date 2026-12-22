@@ -10,6 +10,13 @@ Building the **Blade ecosystem** — launching **March 2027**.
 
 I build original, practical software across AI, gamified learning, and the web. Open-source projects inspire me to raise the quality of my own work — I learn from their ideas, respect their licenses and credits, and build my own implementation rather than copying theirs.
 
+## Tech stack
+
+- **Languages:** TypeScript, JavaScript, Python, Kotlin, HTML/CSS
+- **Frontend:** React, Vite, modern CSS
+- **AI & tooling:** LLM APIs, AI agents, GitHub Copilot, Model Context Protocol (MCP)
+- **Practices:** small focused PRs, regression tests, clear documentation, accessibility
+
 ## Featured projects
 
 - **[Blade Industries](https://github.com/siddharthblade103-lab/blade-industries)** — Official website for Blade Industries.
@@ -18,19 +25,22 @@ I build original, practical software across AI, gamified learning, and the web. 
 - **[Browser Game Experiment](https://github.com/siddharthblade103-lab/browser-game-experiment)** — Browser-based game experiment (HTML).
 - **[Personal Website](https://github.com/siddharthblade103-lab/siddharthblade103-lab)** — Personal site and profile.
 
-## Achievements
-
-- **Pull Shark** — Earned for merged pull requests on GitHub.
-- **Pro** — GitHub Pro highlight on my profile.
-- **67 contributions in the last year** — Including public contributions and anonymized private contributions shown on my profile.
-
 ## Open-source contributions
 
 I contribute at a natural pace, with focused, quality changes and clear pull-request descriptions.
 
+### Upstream pull requests
+
+- **[anthropics/claude-agent-sdk-python](https://github.com/anthropics/claude-agent-sdk-python)** — [PR #1706](https://github.com/anthropics/claude-agent-sdk-python/pull/1706): prevent key collisions in the Redis/S3 session-store examples, with regression tests. *(Under review)*
+- **[excalidraw/excalidraw](https://github.com/excalidraw/excalidraw)** — [PR #13149](https://github.com/excalidraw/excalidraw/pull/13149): dedupe rectangle corner intersections in the math package, with a regression test. *(Under review)*
 - **[vanilla-js-projects-hub](https://github.com/Sarfarosh-0/vanilla-js-projects-hub)** (MIT License)
-  - [PR #32](https://github.com/Sarfarosh-0/vanilla-js-projects-hub/pull/32) — Merged: clear the Basic Todo App input with the Escape key.
-  - [PR #33](https://github.com/Sarfarosh-0/vanilla-js-projects-hub/pull/33) — Digital Clock: persist and highlight the selected 12-hour / 24-hour format for the session, with accessible pressed state.
+  - [PR #32](https://github.com/Sarfarosh-0/vanilla-js-projects-hub/pull/32) — Merged: clear the Basic Timer and To-Do List console errors.
+  - [PR #33](https://github.com/Sarfarosh-0/vanilla-js-projects-hub/pull/33) — Digital Clock: persist and restore 12/24-hour format.
+
+## Achievements
+
+- **Pull Shark** — Earned for merged pull requests on GitHub.
+- **Pro** — GitHub Pro highlight on my profile.
 
 ## Principles
 
@@ -38,12 +48,3 @@ I contribute at a natural pace, with focused, quality changes and clear pull-req
 - Follow each project's license and keep original credits intact.
 - Prefer small, well-tested, well-documented contributions over rushed changes.
 - Make every project better through accessibility, clarity, and reliability.
-
-## What I'm building
-
-I'm building the Blade ecosystem: a connected set of products spanning AI, learning, and everyday tools, with a public launch planned for March 2027.
-
-## Connect
-
-- Email: [siddharthblade103@gmail.com](mailto:siddharthblade103@gmail.com)
-- GitHub: [@siddharthblade103-lab](https://github.com/siddharthblade103-lab)
